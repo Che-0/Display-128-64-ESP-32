@@ -2,6 +2,9 @@
 
 Herramienta en Python para convertir imágenes a byte arrays compatibles con displays OLED SH1106 de 128×64 px conectados a un ESP32 vía I2C.
 
+
+![Display OLED mostrando imagen](proyecto.jpg)
+
 ---
 
 ## ¿Qué hace este proyecto?
